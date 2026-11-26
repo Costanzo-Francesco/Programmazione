@@ -1,0 +1,1 @@
+#richiedi a utente inserimento numero intero positivp, quel numero corrisponde a dimensione matrice
